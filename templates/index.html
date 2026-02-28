@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="STYLE SENSE — GenAI-Powered Fashion Recommendation System. Discover your unique style with AI-curated outfit suggestions, trending looks, and color palette tools.">
+    <title>STYLE SENSE — AI Fashion Recommendations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- ═══════════════ NAVIGATION ═══════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">STYLE<span class="logo-accent">SENSE</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#quiz" class="nav-link">Style Quiz</a></li>
+                <li><a href="#recommend" class="nav-link">Recommendations</a></li>
+                <li><a href="#trending" class="nav-link">Trending</a></li>
+                <li><a href="#colorlab" class="nav-link">Color Lab</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                GenAI Powered
+            </div>
+            <h1 class="hero-title">
+                Your Personal<br>
+                <span class="hero-gradient-text">AI Fashion Stylist</span>
+            </h1>
+            <p class="hero-subtitle">
+                Discover your unique style with intelligent outfit recommendations, 
+                trending looks, and color palette tools — all powered by advanced AI.
+            </p>
+            <div class="hero-actions">
+                <a href="#quiz" class="btn btn-primary">
+                    <span>Take Style Quiz</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#recommend" class="btn btn-glass">
+                    <span>Get Recommendations</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-suffix">K+</span>
+                    <span class="stat-label">Outfits Curated</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Style Accuracy</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="6">0</span>
+                    <span class="stat-label">Style Profiles</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- ═══════════════ STYLE QUIZ ═══════════════ -->
+    <section class="section section-quiz" id="quiz">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">✦ Discover Your Style</span>
+                <h2 class="section-title">Style Profile Quiz</h2>
+                <p class="section-desc">Answer 5 quick questions and let our AI analyze your fashion personality.</p>
+            </div>
+
+            <div class="quiz-container" id="quizContainer">
+                <!-- Question 1 -->
+                <div class="quiz-step active" data-step="1">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" style="width: 20%"></div>
+                    </div>
+                    <p class="quiz-question-number">Question 1 of 5</p>
+                    <h3 class="quiz-question">How would you describe your ideal weekend outfit?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-question="q1" data-answer="a">
+                            <span class="option-emoji">👔</span>
+                            <span class="option-text">Tailored and polished</span>
+                        </button>
+                        <button class="quiz-option" data-question="q1" data-answer="b">
+                            <span class="option-emoji">🔥</span>
+                            <span class="option-text">Edgy and bold</span>
+                        </button>
+                        <button class="quiz-option" data-question="q1" data-answer="c">
+                            <span class="option-emoji">🌸</span>
+                            <span class="option-text">Soft and feminine</span>
+                        </button>
+                        <button class="quiz-option" data-question="q1" data-answer="d">
+                            <span class="option-emoji">🌿</span>
+                            <span class="option-text">Free-spirited and eclectic</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="quiz-step" data-step="2">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" style="width: 40%"></div>
+                    </div>
+                    <p class="quiz-question-number">Question 2 of 5</p>
+                    <h3 class="quiz-question">Which color palette resonates with you most?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-question="q2" data-answer="a">
+                            <span class="option-emoji">◻️</span>
+                            <span class="option-text">Neutrals and monochromes</span>
+                        </button>
+                        <button class="quiz-option" data-question="q2" data-answer="b">
+                            <span class="option-emoji">👑</span>
+                            <span class="option-text">Bold jewel tones</span>
+                        </button>
+                        <button class="quiz-option" data-question="q2" data-answer="c">
+                            <span class="option-emoji">🎀</span>
+                            <span class="option-text">Soft pastels and blush</span>
+                        </button>
+                        <button class="quiz-option" data-question="q2" data-answer="d">
+                            <span class="option-emoji">🎨</span>
+                            <span class="option-text">Bright and eclectic mixes</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="quiz-step" data-step="3">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" style="width: 60%"></div>
+                    </div>
+                    <p class="quiz-question-number">Question 3 of 5</p>
+                    <h3 class="quiz-question">What's your go-to accessory?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-question="q3" data-answer="a">
+                            <span class="option-emoji">⌚</span>
+                            <span class="option-text">A classic timepiece</span>
+                        </button>
+                        <button class="quiz-option" data-question="q3" data-answer="b">
+                            <span class="option-emoji">📿</span>
+                            <span class="option-text">Layered jewelry and scarves</span>
+                        </button>
+                        <button class="quiz-option" data-question="q3" data-answer="c">
+                            <span class="option-emoji">💎</span>
+                            <span class="option-text">Statement earrings</span>
+                        </button>
+                        <button class="quiz-option" data-question="q3" data-answer="d">
+                            <span class="option-emoji">🕶️</span>
+                            <span class="option-text">A clean leather bag</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="quiz-step" data-step="4">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" style="width: 80%"></div>
+                    </div>
+                    <p class="quiz-question-number">Question 4 of 5</p>
+                    <h3 class="quiz-question">Your fashion icon would most likely be…</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-question="q4" data-answer="a">
+                            <span class="option-emoji">🌹</span>
+                            <span class="option-text">Audrey Hepburn</span>
+                        </button>
+                        <button class="quiz-option" data-question="q4" data-answer="b">
+                            <span class="option-emoji">⚡</span>
+                            <span class="option-text">Rihanna</span>
+                        </button>
+                        <button class="quiz-option" data-question="q4" data-answer="c">
+                            <span class="option-emoji">🎩</span>
+                            <span class="option-text">David Beckham</span>
+                        </button>
+                        <button class="quiz-option" data-question="q4" data-answer="d">
+                            <span class="option-emoji">✨</span>
+                            <span class="option-text">Zendaya</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="quiz-step" data-step="5">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" style="width: 100%"></div>
+                    </div>
+                    <p class="quiz-question-number">Question 5 of 5</p>
+                    <h3 class="quiz-question">How do you feel about patterns?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-question="q5" data-answer="a">
+                            <span class="option-emoji">▫️</span>
+                            <span class="option-text">Keep it solid and simple</span>
+                        </button>
+                        <button class="quiz-option" data-question="q5" data-answer="b">
+                            <span class="option-emoji">🌀</span>
+                            <span class="option-text">Mix and clash fearlessly</span>
+                        </button>
+                        <button class="quiz-option" data-question="q5" data-answer="c">
+                            <span class="option-emoji">💫</span>
+                            <span class="option-text">Love bold, dramatic prints</span>
+                        </button>
+                        <button class="quiz-option" data-question="q5" data-answer="d">
+                            <span class="option-emoji">🔲</span>
+                            <span class="option-text">Subtle, traditional patterns</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Result -->
+            <div class="quiz-result hidden" id="quizResult">
+                <div class="result-card">
+                    <div class="result-icon" id="resultIcon"></div>
+                    <h3 class="result-title" id="resultTitle"></h3>
+                    <p class="result-desc" id="resultDesc"></p>
+                    <div class="result-confidence">
+                        <span>AI Confidence</span>
+                        <div class="confidence-bar">
+                            <div class="confidence-fill" id="confidenceFill"></div>
+                        </div>
+                        <span id="confidenceValue"></span>
+                    </div>
+                    <div class="result-tips" id="resultTips"></div>
+                    <button class="btn btn-primary" onclick="resetQuiz()">
+                        <span>Retake Quiz</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ RECOMMENDATIONS ═══════════════ -->
+    <section class="section section-recommend" id="recommend">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">✦ AI-Powered Picks</span>
+                <h2 class="section-title">Get Personalized Outfits</h2>
+                <p class="section-desc">Tell us about the occasion and let our AI curate the perfect look for you.</p>
+            </div>
+
+            <div class="recommend-controls">
+                <div class="control-group">
+                    <label class="control-label">Occasion</label>
+                    <div class="pill-group" id="occasionPills">
+                        <button class="pill active" data-value="casual">Casual</button>
+                        <button class="pill" data-value="office">Office</button>
+                        <button class="pill" data-value="date night">Date Night</button>
+                        <button class="pill" data-value="party">Party</button>
+                        <button class="pill" data-value="formal">Formal</button>
+                        <button class="pill" data-value="vacation">Vacation</button>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <label class="control-label">Style</label>
+                    <div class="pill-group" id="stylePills">
+                        <button class="pill active" data-value="classic">Classic</button>
+                        <button class="pill" data-value="romantic">Romantic</button>
+                        <button class="pill" data-value="streetwear">Streetwear</button>
+                        <button class="pill" data-value="minimalist">Minimalist</button>
+                        <button class="pill" data-value="bohemian">Bohemian</button>
+                        <button class="pill" data-value="glamorous">Glamorous</button>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <label class="control-label">Season</label>
+                    <div class="pill-group" id="seasonPills">
+                        <button class="pill active" data-value="spring">Spring 🌸</button>
+                        <button class="pill" data-value="summer">Summer ☀️</button>
+                        <button class="pill" data-value="fall">Fall 🍂</button>
+                        <button class="pill" data-value="winter">Winter ❄️</button>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-generate" id="generateBtn" onclick="getRecommendations()">
+                    <span class="btn-sparkle">✨</span>
+                    <span>Generate Outfit</span>
+                    <div class="btn-loader hidden" id="btnLoader"></div>
+                </button>
+            </div>
+
+            <div class="ai-note hidden" id="aiNote"></div>
+
+            <div class="recommend-grid" id="recommendGrid">
+                <div class="empty-state">
+                    <div class="empty-icon">👗</div>
+                    <p>Select your preferences above and click <strong>Generate Outfit</strong> to get AI-powered recommendations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ TRENDING ═══════════════ -->
+    <section class="section section-trending" id="trending">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">✦ What's Hot</span>
+                <h2 class="section-title">Trending Right Now</h2>
+                <p class="section-desc">Stay ahead of the curve with the latest fashion trends curated by our AI.</p>
+            </div>
+            <div class="trending-grid" id="trendingGrid">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ COLOR LAB ═══════════════ -->
+    <section class="section section-colorlab" id="colorlab">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">✦ Color Theory</span>
+                <h2 class="section-title">Color Lab</h2>
+                <p class="section-desc">Explore harmonious color palettes for your outfits or generate one from any color.</p>
+            </div>
+
+            <div class="colorlab-controls">
+                <div class="palette-presets">
+                    <button class="palette-btn active" data-type="warm">🌅 Warm Sunset</button>
+                    <button class="palette-btn" data-type="cool">🌊 Ocean Breeze</button>
+                    <button class="palette-btn" data-type="earth">🍂 Earthy Harvest</button>
+                    <button class="palette-btn" data-type="jewel">💎 Jewel Tones</button>
+                    <button class="palette-btn" data-type="pastel">🎀 Pastel Dream</button>
+                    <button class="palette-btn" data-type="monochrome">🖤 Monochrome</button>
+                </div>
+                <div class="custom-color-section">
+                    <label class="control-label">Or pick a custom base color:</label>
+                    <div class="color-picker-wrap">
+                        <input type="color" id="customColor" value="#6C5CE7" class="color-input">
+                        <button class="btn btn-glass btn-sm" onclick="generateCustomPalette()">Generate Palette</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="palette-display" id="paletteDisplay">
+                <!-- Loaded dynamically -->
+            </div>
+            <p class="palette-description" id="paletteDescription"></p>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">✦</span>
+                    <span class="logo-text">STYLE<span class="logo-accent">SENSE</span></span>
+                    <p class="footer-tagline">AI-Powered Fashion for Everyone</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#quiz">Style Quiz</a>
+                    <a href="#recommend">Recommendations</a>
+                    <a href="#trending">Trending</a>
+                    <a href="#colorlab">Color Lab</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 STYLE SENSE. Powered by GenAI.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "target": "ES2020",
+        "module": "none",
+        "strict": true,
+        "outFile": "./static/script.js",
+        "lib": ["ES2020", "DOM", "DOM.Iterable"],
+        "sourceMap": false,
+        "skipLibCheck": true
+    },
+    "include": ["static/**/*.ts"]
+}
